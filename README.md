@@ -1,4 +1,4 @@
-# PaperQA2
+# Scholar Assist AI
 
 <!-- pyml disable-num-lines 6 line-length -->
 
