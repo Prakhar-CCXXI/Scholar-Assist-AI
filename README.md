@@ -8,7 +8,7 @@
 ![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)
 ![PyPI Python Versions](https://img.shields.io/pypi/pyversions/paper-qa)
 
-PaperQA2 is a package for doing high-accuracy retrieval augmented generation (RAG) on PDFs, text files, Microsoft Office documents, and source code files,
+Scholar Assist AI is a package for doing high-accuracy retrieval augmented generation (RAG) on PDFs, text files, Microsoft Office documents, and source code files,
 with a focus on the scientific literature.
 See our [recent 2024 paper](https://paper.wikicrow.ai)
 to see examples of PaperQA2's superhuman performance in scientific tasks like
